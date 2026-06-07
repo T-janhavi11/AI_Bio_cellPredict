@@ -1,21 +1,4 @@
-[![Black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
-[![Tests](https://github.com/lowe-lab-ucl/cellx-predict/actions/workflows/cellxpred.yml/badge.svg)](lowe-lab-ucl/cellx-predict/actions)
 
-![header](assets/header.png)
-
-# cellx-predict
-
-This package provides a reference implementation of a tau-VAE. The tau-VAE network is able to learn an explainable model of cell behaviour from timelapse-image sequences.
-
-<p align="center">
-  <img src="assets/problem.png" />
-</p>
-
-## Installation and requirements
-
-### Dependencies
-
-The software requires Python 3.7 (or greater), `numpy`, `scipy`, `tqdm`, `Tensorflow`, `scikit-image` and `scikit-learn`. Further, this repo makes extensive use of the [`cellx`](https://github.com/quantumjot/cellx) and [`btrack`](https://github.com/quantumjot/BayesianTracker) libraries. Full requirements can be found in the `requirements.txt` file.
 
 ### Running in a Docker container
 
@@ -162,19 +145,3 @@ The training can be monitored using Tensorboard as above.
 ### 3. Inference
 
 An example notebook using the full model to perform inference (`inference.ipynb`) can be found in the notebooks folder.
-
-# Citation
-
-```bibtex
-@article{Soelistyo2021.11.24.469554,
-  author = {Soelistyo, Christopher and Vallardi, Giulia and Charras, Guillaume and Lowe, Alan R},
-  title = {Learning the rules of cell competition without prior scientific knowledge},
-  elocation-id = {2021.11.24.469554},
-  year = {2021},
-  doi = {10.1101/2021.11.24.469554},
-  publisher = {Cold Spring Harbor Laboratory},
-  URL = {https://www.biorxiv.org/content/early/2021/11/25/2021.11.24.469554},
-  eprint = {https://www.biorxiv.org/content/early/2021/11/25/2021.11.24.469554.full.pdf},
-  journal = {bioRxiv}
-}
-```
